@@ -49,4 +49,40 @@ public List<Concert> LoadConcerts(out List<string> warnings)
     }
     return concerts;
 }
+
+public List<TaskItem> LoadTasks(out List<string> warnings)
+{
+    warnings = new List<string>();
+    Directory.CreateDirectory(_dataDirectory);
+
+    if (!File.Exists(_tasksPath))
+    {
+        File.WriteAllText(_tasksPath, "Id;Title;Priority;Category;Note;DueDate;IsCompleted;ConcertId\n");
+        return new List<TaskItem>();
+    }
+
+    var tasks = new List<TaskItem>();
+    var lines = File.ReadAllLines(_tasksPath);
+
+    for (int i = 0; i < lines.Length; i++)
+    {
+        string line = lines[i].Trim();
+        if (string.IsNullOrWhiteSpace(line)) continue;
+        if (i == 0 && line.StartsWith("Id;", StringComparison.OrdinalIgnoreCase)) continue;
+
+        string[] parts = line.Split(';');
+        if (parts.Length < 8) continue;
+        
+        if (!int.TryParse(parts[0], out int id) ||
+            !Enum.TryParse<PriorityLevel>(parts[2], true, out PriorityLevel priority) ||
+            !bool.TryParse(parts[6], out bool isCompleted))
+            continue;
+            
+        DateOnly? dueDate = DateOnly.TryParseExact(parts[5], "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out DateOnly d) ? d : null;
+        int? concertId = int.TryParse(parts[7], out int c) ? c : null;
+        
+        tasks.Add(new TaskItem(id, parts[1].Trim(), priority, parts[3].Trim(), parts[4].Trim(), dueDate, isCompleted, concertId));
+    }
+    return tasks;
+}
 }
