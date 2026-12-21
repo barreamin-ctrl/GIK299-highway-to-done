@@ -1,0 +1,52 @@
+using System.Globalization;
+using HighwayToDone.Models;
+
+namespace HighwayToDone.Persistence;
+
+public class CsvStorage
+{
+    private readonly string _dataDirectory;
+    private readonly string _calendarPath;
+    private readonly string _tasksPath;
+    
+    public CsvStorage(string? dataDirectory = null)
+        {
+        _dataDirectory = dataDirectory ?? Path.Combine(AppContext.BaseDirectory, "data");
+        _calendarPath = Path.Combine(_dataDirectory, "rock_calendar.csv");
+        _tasksPath = Path.Combine(_dataDirectory, "tasks.csv");
+        }
+ 
+public List<Concert> LoadConcerts(out List<string> warnings)
+{
+    warnings = new List<string>();
+    Directory.CreateDirectory(_dataDirectory);
+    
+    if (!File.Exists(_calendarPath))
+    {
+        warnings.Add($"Hittade inte {_calendarPath}.");
+        return new List<Concert>();
+    }
+
+    var concerts = new List<Concert>();
+    var lines = File.ReadAllLines(_calendarPath);
+
+    for (int i = 0; i < lines.Length; i++)
+    {
+        string line = lines [i].Trim();
+        if (string.IsNullOrWhiteSpace(line)) continue;
+        if (i == 0 && line.StartsWith("Id;", StringComparison.OrdinalIgnoreCase)) continue;
+
+        string[] parts = line.Split(';');
+        if (parts.Length < 7) continue;
+        
+        if (!int.TryParse(parts[0], out int id) ||
+            !DateOnly.TryParseExact(parts[1], "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out DateOnly date) ||
+            !TimeOnly.TryParse(parts[2], out TimeOnly time) ||
+            !decimal.TryParse(parts[6], NumberStyles.Any, CultureInfo.InvariantCulture, out decimal price))
+            continue;
+        concerts.Add(new Concert(id, date, time, parts[3].Trim(), parts[4].Trim(), parts[5].Trim(), parts[6].Trim()));
+        
+    }
+    return concerts;
+}
+}
