@@ -85,4 +85,21 @@ public List<TaskItem> LoadTasks(out List<string> warnings)
     }
     return tasks;
 }
+public void SaveTasks(IEnumerable<TaskItem> tasks)
+{
+    Directory.CreateDirectory(_dataDirectory);
+    var lines = new List<string> { "Id;Title;Priority;Category;Note;DueDate;IsCompleted;ConcertId" };
+
+    foreach (var task in tasks)
+    {
+        string due = task.DueDate?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) ?? "";
+        string concert = task.ConcertId?.ToString(CultureInfo.InvariantCulture) ?? "";
+        lines.Add(string.Join(';', task.Id, Clean(task.Title), task.Priority, Clean(task.Category), Clean(task.Note), due, task.IsCompleted, concert));
+    }
+
+    File.WriteAllLines(_tasksPath, lines);
 }
+
+private static string Clean(string s) => s.Replace(';', ',').Replace('\n', ' ').Replace('\r', ' ');
+    }
+
