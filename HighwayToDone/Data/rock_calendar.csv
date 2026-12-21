@@ -1,0 +1,101 @@
+Id;Datum;Tid;Band;Spelställe;Stad;Pris
+1;2027-01-15;19:30;The Cult;Plan B;Malmö;345
+2;2027-01-17;19:00;Social Distortion;Berns;Stockholm;445
+3;2027-01-17;20:00;Wolfmother;Fryshuset Klubben;Stockholm;445
+4;2027-01-17;20:30;The Darkness;Pustervik;Göteborg;395
+5;2027-01-18;19:00;Kvelertak;KB;Malmö;395
+6;2027-01-18;20:00;Danko Jones;KB;Malmö;345
+7;2027-01-18;21:00;Rival Sons;Plan B;Malmö;395
+8;2027-01-20;19:30;Sabaton;Avicii Arena;Stockholm;895
+9;2027-01-21;21:00;Mustasch;Nalen;Stockholm;395
+10;2027-01-21;21:00;Sabaton;Saab Arena;Linköping;595
+11;2027-01-30;19:00;The Hives;KB;Malmö;245
+12;2027-02-20;21:00;In Flames;Saab Arena;Linköping;595
+13;2027-02-28;20:30;Opeth;Nalen;Stockholm;445
+14;2027-03-02;19:00;In Flames;Partille Arena;Partille;695
+15;2027-03-04;19:30;Volbeat;Partille Arena;Partille;895
+16;2027-03-04;21:00;Royal Blood;Plan B;Malmö;345
+17;2027-03-16;20:00;Black Stone Cherry;Pustervik;Göteborg;395
+18;2027-03-25;19:30;Danko Jones;Plan B;Malmö;245
+19;2027-03-29;21:00;Gojira;KB;Malmö;495
+20;2027-03-30;20:00;Social Distortion;KB;Malmö;295
+21;2027-04-02;19:30;Airbourne;Nalen;Stockholm;445
+22;2027-04-03;19:00;Biffy Clyro;Partille Arena;Partille;595
+23;2027-04-03;19:30;Rival Sons;Fryshuset Klubben;Stockholm;445
+24;2027-04-08;20:30;Black Stone Cherry;Kulturhuset;Skövde;245
+25;2027-04-17;19:00;Sabaton;Annexet;Stockholm;995
+26;2027-04-17;20:00;Bob Hund;Kulturhuset;Skövde;345
+27;2027-04-18;20:00;The Cult;Sticky Fingers;Göteborg;345
+28;2027-04-19;19:30;Europe;Saab Arena;Linköping;895
+29;2027-04-21;20:00;Royal Republic;Plan B;Malmö;495
+30;2027-04-25;19:00;Deep Purple;Partille Arena;Partille;995
+31;2027-04-29;19:30;Imperial State Electric;Kulturbolaget;Malmö;495
+32;2027-04-29;20:30;Mustasch;Berns;Stockholm;445
+33;2027-05-04;19:00;Opeth;Kulturbolaget;Malmö;245
+34;2027-05-04;19:30;Rival Sons;KB;Malmö;295
+35;2027-05-05;19:00;Thåström;Liseberg;Göteborg;495
+36;2027-05-06;19:00;Judas Priest;Annexet;Stockholm;795
+37;2027-05-08;21:00;Backyard Babies;Berns;Stockholm;495
+38;2027-05-18;19:00;Royal Republic;Folkets Park;Malmö;595
+39;2027-05-18;20:30;Mustasch;Trädgår'n;Göteborg;295
+40;2027-05-21;20:00;Sabaton;Folkets Park;Malmö;395
+41;2027-05-21;20:00;The Cult;Kulturhuset;Skövde;295
+42;2027-05-25;20:00;Volbeat;Folkets Park;Malmö;595
+43;2027-05-30;19:00;Backyard Babies;Sticky Fingers;Göteborg;445
+44;2027-05-31;20:30;Danko Jones;Kulturbolaget;Malmö;395
+45;2027-06-02;21:00;Wolfmother;Gröna Lund;Stockholm;395
+46;2027-06-03;20:00;Backyard Babies;Sticky Fingers;Göteborg;245
+47;2027-06-03;20:30;Opeth;KB;Malmö;345
+48;2027-06-04;20:00;Social Distortion;Liseberg;Göteborg;595
+49;2027-06-08;19:30;Royal Blood;Nalen;Stockholm;495
+50;2027-06-09;14:00;The Hellacopters;Sweden Rock Festival;Sölvesborg;2495
+51;2027-06-09;16:00;Thåström;Sweden Rock Festival;Sölvesborg;2495
+52;2027-06-09;20:00;Airbourne;Sweden Rock Festival;Sölvesborg;2495
+53;2027-06-09;20:00;Royal Blood;Sweden Rock Festival;Sölvesborg;2495
+54;2027-06-09;20:00;Sabaton;Sweden Rock Festival;Sölvesborg;2495
+55;2027-06-09;22:00;The Cult;Sweden Rock Festival;Sölvesborg;2495
+56;2027-06-10;16:00;Arctic Monkeys;Sweden Rock Festival;Sölvesborg;2495
+57;2027-06-10;16:00;Def Leppard;Sweden Rock Festival;Sölvesborg;2495
+58;2027-06-10;16:00;Mastodon;Sweden Rock Festival;Sölvesborg;2495
+59;2027-06-10;18:00;Biffy Clyro;Sweden Rock Festival;Sölvesborg;2495
+60;2027-06-10;20:00;Alice Cooper;Annexet;Stockholm;795
+61;2027-06-10;22:00;Muse;Sweden Rock Festival;Sölvesborg;2495
+62;2027-06-11;14:00;Metallica;Sweden Rock Festival;Sölvesborg;2495
+63;2027-06-11;18:00;Danko Jones;Sweden Rock Festival;Sölvesborg;2495
+64;2027-06-11;20:00;Ghost;Sweden Rock Festival;Sölvesborg;2495
+65;2027-06-11;22:00;Graveyard;Sweden Rock Festival;Sölvesborg;2495
+66;2027-06-11;22:00;Royal Republic;Sweden Rock Festival;Sölvesborg;2495
+67;2027-06-14;19:00;The Cult;Berns;Stockholm;495
+68;2027-06-17;21:00;Royal Blood;Liseberg;Göteborg;395
+69;2027-06-21;20:00;Sabaton;Saab Arena;Linköping;695
+70;2027-06-22;20:00;The Darkness;KB;Malmö;245
+71;2027-06-25;20:30;Graveyard;Trädgår'n;Göteborg;245
+72;2027-06-28;20:00;The Hellacopters;Folkets Park;Malmö;495
+73;2027-06-29;21:00;Ghost;Malmö Arena;Malmö;795
+74;2027-07-05;19:00;Ghost;Malmö Arena;Malmö;895
+75;2027-07-05;19:00;Green Day;Ullevi;Göteborg;995
+76;2027-07-05;19:00;Kvelertak;KB;Malmö;495
+77;2027-07-06;20:30;Bad Religion;Trädgår'n;Göteborg;295
+78;2027-07-06;20:30;Greta Van Fleet;Nalen;Stockholm;345
+79;2027-07-09;19:00;Iron Maiden;Strawberry Arena;Solna;1195
+80;2027-07-10;19:00;Iron Maiden;Ullevi;Göteborg;995
+81;2027-07-10;21:00;Turbonegro;Nalen;Stockholm;395
+82;2027-07-12;20:00;Muse;Malmö Arena;Malmö;795
+83;2027-07-13;19:30;Arctic Monkeys;Saab Arena;Linköping;695
+84;2027-07-16;20:00;Queens of the Stone Age;Avicii Arena;Stockholm;995
+85;2027-07-17;19:00;Green Day;Strawberry Arena;Solna;1395
+86;2027-07-18;21:00;The Hives;Kulturbolaget;Malmö;445
+87;2027-07-21;20:30;Rival Sons;Kulturbolaget;Malmö;395
+88;2027-07-21;20:30;Turbonegro;Sticky Fingers;Göteborg;345
+89;2027-07-22;20:30;The Hives;Pustervik;Göteborg;295
+90;2027-07-22;21:00;Europe;Folkets Park;Malmö;495
+91;2027-07-25;20:30;In Flames;Partille Arena;Partille;895
+92;2027-08-04;19:00;Pearl Jam;Ullevi;Göteborg;995
+93;2027-08-04;21:00;Turbonegro;Berns;Stockholm;295
+94;2027-08-05;20:00;Dropkick Murphys;Saab Arena;Linköping;995
+95;2027-08-14;20:00;In Flames;Saab Arena;Linköping;895
+96;2027-08-16;19:00;Graveyard;Gröna Lund;Stockholm;495
+97;2027-08-18;19:30;Graveyard;Nalen;Stockholm;295
+98;2027-08-21;19:00;Imperial State Electric;Pustervik;Göteborg;395
+99;2027-08-21;19:00;Iron Maiden;Strawberry Arena;Solna;1395
+100;2027-08-21;19:30;Bad Religion;Berns;Stockholm;295
