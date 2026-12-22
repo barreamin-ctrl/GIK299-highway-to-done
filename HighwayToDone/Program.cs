@@ -96,9 +96,9 @@ static bool ReadYesNo(string prompt)
 
 static PriorityLevel ReadPriority()
 {
-    Console.Write("Prioritet (Low/Medium/High): ");
+    Console.Write("Prioritet (Lag/Medel/Hög): ");
     string input = Console.ReadLine()?.Trim() ?? "";
-    return Enum.TryParse<PriorityLevel>(input, true, out PriorityLevel prio) ? prio : PriorityLevel.Medium;
+    return Enum.TryParse<PriorityLevel>(input, true, out PriorityLevel prio) ? prio : PriorityLevel.Medel;
 }
 
 static DateOnly? ReadOptionalDate(string prompt)
